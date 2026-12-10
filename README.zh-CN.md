@@ -6,6 +6,8 @@
 
 Pasukalu AI Research Lab 的公开科研实验：围绕 2007 年提出的图论猜想进行数学研究，使用 Lean 4 验证核心声明，并公开证明、实验和审查材料。
 
+论文修订稿已发布于 [alphaXiv（v2）](https://www.alphaxiv.org/abs/2611.central-vertex-distances-total-domination)，引用 DOI 为 [10.83249/29wm-tm29](https://doi.org/10.83249/29wm-tm29)。
+
 ## 研究结果与验证边界
 
 - 第 268 号猜想对应的严格平均中心距离不等式已形式化验证。
